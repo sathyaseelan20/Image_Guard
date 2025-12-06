@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ImageGuard</title>
+  <style>
+    body {
+      width: 300px;
+      font-family: Arial, sans-serif;
+      padding: 10px;
+      text-align: center;
+    }
+    #result {
+      margin-bottom: 10px;
+      font-weight: bold;
+      font-size: 16px;
+    }
+    .benign {
+      color: green;
+    }
+    .malicious {
+      color: red;
+    }
+    #downloadBtn, #yesBtn, #noBtn {
+      padding: 10px;
+      margin: 5px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    #downloadBtn.benign {
+      background-color: green;
+      color: white;
+    }
+    #downloadBtn.malicious {
+      background-color: red;
+      color: white;
+    }
+    #yesBtn {
+      background-color: red;
+      color: white;
+    }
+    #noBtn {
+      background-color: green;
+      color: white;
+    }
+    #buttonContainer {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <h2>ImageGuard</h2>
+  <div id="result">Scanning image...</div>
+<center><button id="downloadBtn">Download</button></center>
+  <div id="buttonContainer">
+    <button id="yesBtn">Yes</button>
+    <button id="noBtn">No</button>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
